@@ -1,0 +1,5 @@
+homepage: "https://ahmed-abdelhamed.com/"
+documentation: "https://ahmed-abdelhamed.com/en/gtm-arabic-normalizer/"
+versions:
+  - sha: "1a078c66f8c718c8eb4806551d028cacb7fa9c36"
+    changeNotes: Initial release.
